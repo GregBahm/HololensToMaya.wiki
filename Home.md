@@ -12,6 +12,7 @@ If you're running the standalone app, you can get your log file by doing the fol
 2. Go to File Explorer.
 3. Go to User Files\LocalAppData\HololensToMaya_1.0.0.0_x86__pzq3xp76mxafg\TempState\
 4. Download UnityPlayer.log somewhere.
+5. A box will appear with all the position and rotation animation applied to it. Have fun!
 
 If you're running with the Holographic remoter, do the following.
 1. Click on the Console tab.
